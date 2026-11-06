@@ -8,12 +8,11 @@ Plain HTML and CSS. No installation or build step is required. Open `index.html`
 | --- | --- |
 | Biography, recognition, interviews, reading recommendation | index.html |
 | Music captions and chart order | music.html |
-| CV introduction and displayed pages | cv.html |
 | Colors, spacing, typography, phone layout | styles.css |
-| Replace the CV | assets/cv.pdf |
+| Replace the CV | assets/cv.pdf (also cv.pdf and Curriculum_Vitae.pdf at the root, which are kept as legacy URLs) |
 | Replace the portrait | assets/portrait.jpg |
 
-The HTML is indented and contains comments identifying editable areas. The sidebar appears in each page: update all four if you change contact details or navigation. The stylesheet is shared, so design changes apply to every page.
+The HTML is indented and contains comments identifying editable areas. The sidebar appears in each page: update index.html and music.html if you change contact details or navigation. The stylesheet is shared, so design changes apply to every page.
 
 ### Edit text or links
 
@@ -29,17 +28,9 @@ Charts have descriptive filenames such as top-albums-2024.png. The all-time top 
 
 The top of styles.css defines the main colors in :root. Mobile layout rules are near the bottom. Each declaration is on its own line.
 
-## Plain CV pages
+## CV
 
-The CV displays three high-resolution page images, with no viewer toolbar or thumbnails. Screen readers receive extracted document text. The “Download CV PDF” button points to assets/cv.pdf.
-
-When updating your CV, replace assets/cv.pdf and regenerate the page images with Poppler:
-
-```text
-pdftoppm -png -r 180 assets/cv.pdf assets/cv-page
-```
-
-This command produces cv-page-1.png, cv-page-2.png, and cv-page-3.png. If the page count changes, update the page blocks in cv.html. Update the hidden text in each block for screen readers as well. Ordinary website text edits still require no build step.
+The CV link in the sidebar and the homepage button point directly to assets/cv.pdf. To update the CV, replace that file (and the two root copies). cv.html is only a redirect to the PDF so old links keep working.
 
 ## Publish on GitHub Pages
 
@@ -53,8 +44,4 @@ The three original homepage photos are in assets/category-theory-talk.jpg, asset
 
 ## AI Risk Essay
 
-`ai-risk-essay.html` preserves all 21 pages and their exact visual formatting. The original PDF is `assets/ai-risk-essay.pdf`. Each page combines its visual rendering with selectable HTML text and real HTML links. All web links, citations, and footnotes from the PDF work on the page. Internal references jump to their original destination within the essay. Hover or focus highlights a link.
-
-The PDF download remains available. Each page's text and links are grouped in a commented page section in the HTML. Image and link coordinates scale together on smaller screens. Because the PDF layout is preserved, it does not reflow like an ordinary article.
-
-If replacing the essay, regenerate both the page images and the HTML text/link positions from the new PDF. Replacing only the image files would leave link targets misaligned. Routine sidebar and heading edits still require no build step.
+The AI Risk Essay link points directly to the Substack post (https://vibbz.substack.com/p/should-we-care-about-ai-risks). ai-risk-essay.html is only a redirect to it so old links keep working. The original PDF remains at assets/ai-risk-essay.pdf but is no longer linked.
