@@ -488,6 +488,16 @@ footer {
   margin-top: 24px;
 }
 
+.home-photos figure {
+  margin: 0;
+}
+
+.home-photos figcaption {
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
 .home-photos img {
   display: block;
   width: 100%;
