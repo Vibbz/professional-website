@@ -284,6 +284,19 @@ h3 {
   border:0;
 }
 
+.press a > div {
+  flex:1;
+}
+
+.press .thumb {
+  flex:none;
+  width:96px;
+  height:54px;
+  object-fit:cover;
+  border-radius:4px;
+  border:1px solid var(--line);
+}
+
 .recommendation p {
   margin:0 0 12px;
 }
